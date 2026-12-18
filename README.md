@@ -36,7 +36,6 @@ Currently seeking a Software Development Internship where I can sharpen my skill
   <img src="https://img.shields.io/badge/MERN_Stack-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 </p>
 ---
-🎯 Current Focus & Learning
 
 - 🌱 Currently learning: **Flutter**, **Devops**
 - 🔨 Currently building: **AI Customer Support System**
